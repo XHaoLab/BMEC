@@ -15,7 +15,6 @@ root_user = [0]
 v0 = via.VIA(adata.obsm['X_pca'][:, 0:ncomps], true_label, knn=knn, too_big_factor=0.4, preserve_disconnected=True, dataset='group', random_seed=random_seed,root_user=root_user)
 v0.run_VIA()
 
-#绘图
 embedding = adata.obsm['X_umap']
 grouping = adata.obs['cell_type']
 group_color_map = {
