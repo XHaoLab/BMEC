@@ -19,7 +19,7 @@ for (sender in c("endothelial_cell_names")) {
       seurat_obj = scRNA, 
       expression_pct = 0.1,  
       condition_colname = "sample_type",
-      condition_oi = "4T1.2", condition_reference = "sham", 
+      condition_oi = "sample_type1", condition_reference = "sample_type2", 
       receiver = receiver,  
       geneset = "DE", 
       lfc_cutoff = 0.25, 
