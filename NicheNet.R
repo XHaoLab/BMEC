@@ -32,7 +32,6 @@ for (sender in c("endothelial_cell_names")) {
       weighted_networks = weighted_networks
     )
     
-    #提取
     ligand_receptor_df_temp = nichenet_output$ligand_receptor_df
     ligand_receptor_df_temp$sender = sender
     ligand_receptor_df_temp$receiver = receiver
